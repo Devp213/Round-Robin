@@ -1,0 +1,22 @@
+#canvas {
+  border: 1px solid #ccc;
+  background: #999797;
+}
+
+body {
+  font-family: Arial;
+}
+
+button {
+  padding: 6px 10px;
+}
+
+body { 
+    font-family: Arial; 
+}
+button { 
+    margin: 5px; 
+}
+svg { 
+    border: 1px solid #ccc; margin-top: 10px; 
+}

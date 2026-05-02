@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Round Robin SVG</title>
+  <link rel="stylesheet" href="estilo.css" >
+</head>
+<body>
+
+<h2>Simulación Round Robin </h2>
+
+<button id="btnStep">Step</button>
+<button id="btnReset">Reset</button>
+<button id="btnAddCPU">+ CPU</button>
+<button id="btnRemoveCPU">- CPU</button>
+
+<p>CPUs activas: <span id="cpuCount"></span></p>
+<p>Tiempo T: <span id="tiempo">0</span></p>
+
+<svg id="canvas" width="800" height="300"></svg>
+
+<!-- Importante: defer -->
+<script src="./JS/control.js" defer></script>
+<script src="./JS/animacion.js" defer></script>
+
+</body>
+</html>
