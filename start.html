@@ -9,13 +9,29 @@
 
 <h2>Simulación Round Robin </h2>
 
-<button id="btnStep">Step</button>
-<button id="btnReset">Reset</button>
-<button id="btnAddCPU">+ CPU</button>
-<button id="btnRemoveCPU">- CPU</button>
+<div class="control-card">
+  <button id="btnStep">Step</button>
+  <button id="btnReset">Reset</button>
+  <button id="btnAddCPU">+ CPU</button>
+  <button id="btnRemoveCPU">- CPU</button>
+</div>
 
-<p>CPUs activas: <span id="cpuCount"></span></p>
-<p>Tiempo T: <span id="tiempo">0</span></p>
+<div class="info-container">
+  <div class="info-card">
+    <p>CPUs activas: </p>
+    <div class="info-box">
+      <span class="info-text" id="cpuCount"></span>
+    </div>
+  </div>
+  <div class="info-card">
+    <p>Tiempo T: </p>
+    <div class="info-box">
+      <span class="info-text" id="tiempo">0</span>
+    </div>
+  </div>
+</div>
+
+
 
 <svg id="canvas" width="800" height="300"></svg>
 
